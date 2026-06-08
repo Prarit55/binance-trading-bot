@@ -1,0 +1,15 @@
+2026-06-08 21:20:52,152 - INFO - [orders.py:23] - Executing order submission structure for BTCUSDT
+2026-06-08 21:20:52,152 - INFO - [client.py:39] - Sending POST request to /fapi/v1/order with params: ['symbol', 'side', 'type', 'quantity', 'price', 'timeInForce', 'timestamp']
+2026-06-08 21:33:03,918 - INFO - [orders.py:23] - Executing order submission structure for BTCUSDT
+2026-06-08 21:33:03,919 - INFO - [client.py:39] - Sending POST request to /fapi/v1/order with params: ['symbol', 'side', 'type', 'quantity', 'timestamp']
+2026-06-08 21:33:04,410 - ERROR - [client.py:46] - API Error Response (400): {'code': -2019, 'msg': 'Margin is insufficient.'}
+2026-06-08 21:33:04,411 - ERROR - [client.py:51] - Network error encountered during API call: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=2.0&timestamp=1780934583919&signature=46cf075a0bd2bc0513dec3ab621aa358c3957bb96c1838c9898593c5e209e53c
+2026-06-08 21:40:36,865 - INFO - [orders.py:23] - Executing order submission structure for BTCUSDT
+2026-06-08 21:40:36,866 - INFO - [client.py:39] - Sending POST request to /fapi/v1/order with params: ['symbol', 'side', 'type', 'quantity', 'timestamp']
+2026-06-08 21:40:37,323 - ERROR - [client.py:46] - API Error Response (400): {'code': -1102, 'msg': "Mandatory parameter 'quantity' was not sent, was empty/null, or malformed."}
+2026-06-08 21:40:37,323 - ERROR - [client.py:51] - Network error encountered during API call: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=1e-05&timestamp=1780935036865&signature=9b9b19454aab040a034f98b80a2ea897200837eef2f318e6e3bd8dfa7fead0c1
+2026-06-08 21:40:57,306 - INFO - [orders.py:23] - Executing order submission structure for BTCUSDT
+2026-06-08 21:40:57,307 - INFO - [client.py:39] - Sending POST request to /fapi/v1/order with params: ['symbol', 'side', 'type', 'quantity', 'timestamp']
+2026-06-08 21:42:28,312 - INFO - [orders.py:23] - Executing order submission structure for BTCUSDT
+2026-06-08 21:42:28,313 - INFO - [client.py:39] - Sending POST request to /fapi/v1/order with params: ['symbol', 'side', 'type', 'quantity', 'timestamp']
+2026-06-08 21:42:29,798 - INFO - [client.py:39] - Sending GET request to /fapi/v1/order with params: ['symbol', 'orderId', 'timestamp']
